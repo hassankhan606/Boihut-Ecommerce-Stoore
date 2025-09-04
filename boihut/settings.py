@@ -88,8 +88,12 @@ AUTH_USER_MODEL  = 'accounts.Account'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'boihut_db',
+        'USER': 'postgres',      # The user you used to create the database
+        'PASSWORD': 'hafiz@0000', # The password for your postgres user
+        'HOST': 'localhost',        # The database server address
+        'PORT': '5432',             # The default port for PostgreSQL
     }
 }
 
